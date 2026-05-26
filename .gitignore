@@ -1,0 +1,4 @@
+
+# Ignore local Google OAuth secrets
+client_secret_2_254961102458-0rsuie9fk70f8h7v2faujbu4ht28th6f.apps.googleusercontent.com.json
+config/google.php
